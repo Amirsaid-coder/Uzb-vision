@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">ImoSign</string>
+    <string name="app_subtitle">O\u2019zbek imo-ishora tili</string>
+    <string name="mode_offline_badge">ОФФЛАЙН</string>
+    <string name="mode_tabletop_active">На столе 180°</string>
+    <string name="mode_tabletop_normal">Обычный вид</string>
+
+    <string name="cd_switch_camera">Переключить камеру</string>
+    <string name="cd_toggle_tabletop">Перевернуть вид для режима на столе</string>
+    <string name="cd_toggle_mirror">Отразить камеру по горизонтали</string>
+    <string name="cd_open_calibration">Калибровка и словарь жестов</string>
+    <string name="cd_open_notes">Открыть сохранённые заметки</string>
+    <string name="cd_navigate_back">Назад</string>
+    <string name="cd_speak_phrase">Озвучить фразу</string>
+    <string name="cd_stop_speaking">Остановить озвучку</string>
+    <string name="cd_undo_word">Удалить последнее слово</string>
+    <string name="cd_clear_phrase">Очистить текст</string>
+    <string name="cd_save_note">Сохранить в заметки</string>
+    <string name="cd_select_voice">Выбрать голос синтеза речи</string>
+    <string name="cd_copy_note">Скопировать текст заметки</string>
+    <string name="cd_delete_note">Удалить заметку</string>
+    <string name="cd_standby_backdrop">Декоративный стеклянный фон</string>
+
+    <string name="btn_clear">Очистить</string>
+    <string name="btn_save_to_notes">Сохранить в заметки</string>
+    <string name="btn_auto_speak">Автоозвучка</string>
+    <string name="btn_speak">Озвучить</string>
+    <string name="btn_notes">Заметки</string>
+    <string name="btn_grant_camera">Включить камеру</string>
+    <string name="btn_open_settings">Настройки приложения</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_reset_defaults">Сбросить</string>
+    <string name="btn_close">Готово</string>
+
+    <string name="phrase_placeholder">Покажите жест UzSL перед камерой…</string>
+    <string name="status_tracking_ready">Ожидание руки в кадре</string>
+    <string name="status_hand_detected">Рука отслеживается</string>
+    <string name="status_model_loading">Загрузка модели MediaPipe…</string>
+    <string name="status_model_error">Ошибка модели рук</string>
+    <string name="status_holding_gesture">Удерживайте жест</string>
+    <string name="status_gesture_committed">Распознано</string>
+
+    <string name="camera_permission_title">Доступ к камере для перевода UzSL</string>
+    <string name="camera_permission_body">Положите смартфон на стол и направьте камеру на собеседника. Вся обработка жестов выполняется локально на устройстве без интернета.</string>
+    <string name="camera_permission_denied_hint">Разрешение на камеру отклонено. Вы можете выдать его в настройках или открыть сохранённые заметки.</string>
+
+    <string name="dialog_save_note_title">Сохранить фразу в заметки</string>
+    <string name="dialog_phrase_label">Распознанная фраза</string>
+    <string name="dialog_note_label">Комментарий или контекст (необязательно)</string>
+    <string name="dialog_note_placeholder">Например: Встреча, аптека, вопрос…</string>
+    <string name="dialog_tag_label">Тег</string>
+
+    <string name="notes_screen_title">Сохранённые заметки</string>
+    <string name="notes_search_placeholder">Поиск по фразам и заметкам…</string>
+    <string name="notes_empty_title">Пока нет сохранённых фраз</string>
+    <string name="notes_empty_body">Переведённые жесты UzSL можно сохранить одним нажатием — они хранятся локально на устройстве и доступны без интернета.</string>
+    <string name="notes_copied_toast">Фраза скопирована</string>
+    <string name="notes_saved_toast">Сохранено в заметки</string>
+    <string name="notes_deleted_toast">Заметка удалена</string>
+
+    <string name="calibration_title">Калибровка и словарь UzSL</string>
+    <string name="calibration_tab_tuning">Калибровка</string>
+    <string name="calibration_tab_dictionary">Жесты UzSL</string>
+    <string name="calibration_confidence_label">Порог уверенности</string>
+    <string name="calibration_window_label">Скользящее окно (кадров)</string>
+    <string name="calibration_hold_frames_label">Голосование (кадров удержания)</string>
+    <string name="calibration_ema_label">Сглаживание EMA (α)</string>
+    <string name="calibration_blank_filter_label">Фильтр пустого состояния</string>
+    <string name="calibration_cooldown_label">Пауза повтора (мс)</string>
+    <string name="calibration_skeleton_toggle">Отображать скелет кистей</string>
+    <string name="calibration_tabletop_toggle">Режим «Телефон на столе» (180°)</string>
+    <string name="calibration_mirror_toggle">Зеркальное отражение</string>
+    <string name="calibration_hints_toggle">Показывать перевод на русский</string>
+    <string name="calibration_full_vocab_toggle">Полный словарь на камере (1024+ жестов)</string>
+
+    <string name="cd_open_trainer">Тренажёр и запись датасета UzSL</string>
+    <string name="trainer_title">Тренажёр UzSL</string>
+    <string name="trainer_add_custom">Новый жест UzSL</string>
+    <string name="trainer_export_json">Экспорт JSON для TFLite</string>
+    <string name="trainer_camera_needed">Разрешите доступ к камере на главном экране для записи жестов</string>
+    <string name="trainer_select_prompt">Выберите жест из словаря</string>
+    <string name="trainer_record_32">Записать 32 кдр</string>
+    <string name="trainer_search_hint">Поиск по 1024+ жестам (узб. / рус. / №)…</string>
+    <string name="trainer_empty_recorded">Пока нет записанных семплов. Выберите жест из словаря или создайте свой и запишите 32 кадра — прототип сразу активируется в оффлайн-модели.</string>
+
+    <string name="voice_sheet_title">Голос озвучки (TextToSpeech)</string>
+    <string name="voice_uzbek_available">Узбекский голос (uz-UZ) найден</string>
+    <string name="voice_uzbek_fallback">Узбекский пакет TTS не установлен в системе — выберите доступный голос ниже</string>
+    <string name="voice_system_default">Системный голос по умолчанию</string>
+    <string name="voice_offline_tag">Оффлайн</string>
+    <string name="voice_test_button">Тест: Salom!</string>
+</resources>
